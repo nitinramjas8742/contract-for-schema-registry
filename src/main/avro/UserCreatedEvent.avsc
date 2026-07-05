@@ -1,0 +1,23 @@
+{
+  "type": "record",
+  "namespace": "org.example.event",
+  "name": "UserCreatedEvent",
+  "fields": [
+    {
+      "name": "firstName",
+      "type": "string"
+    },
+    {
+      "name": "lastName",
+      "type": "string"
+    },
+    {
+      "name": "birthDate",
+      "type": "string"
+    },
+    {
+      "name": "email",
+      "type": "string"
+    }
+  ]
+}
